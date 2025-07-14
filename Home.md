@@ -1,4 +1,4 @@
-# Project Hyperion: A Declarative Home Infrastructure Engine
+# Hyperion: A Platform you can't See, Is a Platform you can't Trust.
 
 Welcome to the central knowledge base for Project Hyperion. 
 
